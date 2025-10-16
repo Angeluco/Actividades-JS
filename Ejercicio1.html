@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>Ejercicio 1</h1>
+
+<p id="ejercicio1"></p>
+<p id="ejercicio2"></p>
+<p id="ejercicio3"></p>
+<p id="ejercicio4"></p>
+<p id="ejercicio5"></p>
+<p id="ejercicio6"></p>
+<p id="ejercicio7"></p>
+<p id="ejercicio8"></p>
+<p id="ejercicio9"></p>
+<p id="ejercicio11"></p>
+<p id="ejercicio12"></p>
+
+<script>
+    // Ejercicio 1
+    let saludo = "Bienvenido";
+    document.getElementById("ejercicio1").innerHTML = saludo;
+    
+    // Ejercicio 2
+    let edad = 18;
+    document.getElementById("ejercicio2").innerHTML = edad;
+    
+    // Ejercicio 3
+    let booleano = true;
+    document.getElementById("ejercicio3").innerHTML = booleano;
+    
+    // Ejercicio 4
+    let nulo = null;
+    let undefinido;
+    document.getElementById("ejercicio4").innerHTML = nulo + "<br>" + undefinido;
+    
+    // Ejercicio 5
+    const object = { name: "PC", price: 1000, category: "Electronics" };
+    document.getElementById("ejercicio5").innerHTML = "Nombre: " + object.name + ", Precio: " + object.price + ", Categoría: " + object.category;
+    
+    // Ejercicio 6
+    const ciudades = ["Madrid", "Barcelona", "Valencia"];
+    document.getElementById("ejercicio6").innerHTML = ciudades.join(", ");
+    
+    // Ejercicio 7
+    let color = "Rojo";
+    document.getElementById("ejercicio7").innerHTML = color + "<br>";
+    color = "Azul";
+    document.getElementById("ejercicio7").innerHTML += color + "<br>";
+    
+    // Ejercicio 8
+    let sinvalor = undefined;
+    let nulo2 = null;
+    document.getElementById("ejercicio8").innerHTML = sinvalor + "<br>" + nulo2;
+    
+    // Ejercicio 9
+    function crearvariable() {
+        let variableLocal = "Soy una variable local";
+        document.getElementById("ejercicio9").innerHTML = variableLocal + "<br>" + variablenoLocal;
+    }
+    let variablenoLocal = "Soy una variable global";
+    crearvariable();
+    
+    // Ejercicio 11
+    let numero1 = 5;
+    let numero2 = 10;
+    let suma = numero1 + numero2;
+    let resta = numero1 - numero2;
+    let multiplicacion = numero1 * numero2;
+    let division = numero1 / numero2;
+    let modulo = numero2 % numero1;
+    document.getElementById("ejercicio11").innerHTML = "Suma: " + suma + "<br>" +
+        "Resta: " + resta + "<br>" +
+        "Multiplicación: " + multiplicacion + "<br>" +
+        "División: " + division + "<br>" +
+        "Módulo: " + modulo;
+
+    // Ejercicio 12
+    let cadena = "Hola Jose Luis, ¿cómo estás?<br>Estoy bien, gracias.<br>¿Y tú?<br>Yo también estoy bien.";
+    document.getElementById("ejercicio12").innerHTML = cadena;
+</script>
+
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 3.1</title>
+</head>
+<body>
+    <p id="area"></p>
+    <p id="perimetro"></p>
+    <script>
+        let radio = parseFloat(prompt("Introduce el radio del círculo:"));
+        function calcularArea(r) {
+            return Math.PI * Math.pow(r, 2);
+        }
+        function calcularPerimetro(r) {
+            return 2 * Math.PI * r;
+        }
+        document.getElementById("area").innerHTML = "Área: " + calcularArea(radio).toFixed(2);
+        document.getElementById("perimetro").innerHTML = "Perímetro: " + calcularPerimetro(radio).toFixed(2); 
+    </script>
+</body>
+</html>

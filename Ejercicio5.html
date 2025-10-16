@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 5</title>
+</head>
+<body>
+        <p id="ejercicio1"></p>
+        <p id="ejercicio2"></p>
+        <p id="ejercicio3"></p>
+        <p id="ejercicio4"></p>
+        <p id="ejercicio5"></p>
+        <p id="ejercicio6"></p>
+        <p id="ejercicio7"></p>
+        <p id="ejercicio8"></p>
+        <p id="ejercicio9"></p>
+        <script>
+        // Ejercicio 1
+        let text1 = "";
+        for (let a = 20; a <= 30; a++) {
+            text1 += a + " ";
+        }
+        document.getElementById("ejercicio1").innerHTML = "Números del 20 al 30: " + text1;
+        // Ejercicio 2
+        let text2 = "";
+        for (let b = 30; b <= 50; b++) {
+            if (b % 2 === 0) {
+                text2 += b + " ";
+            }
+        }
+        document.getElementById("ejercicio2").innerHTML = "Pares del 30 al 50: " + text2;
+        // Ejercicio 3
+        let sum = 0;
+        for (let c = 1; c <= 50; c++) {
+            sum += c;
+        }
+        document.getElementById("ejercicio3").innerHTML = "La suma de los primeros 50 números naturales es: " + sum;
+        // Ejercicio 4
+        text4 = "";
+        for (let d = 0; d <= 10; d++) {
+            resultado = 8 * d;
+            text4 += "8 x " + d + " = " + resultado + "<br>";
+        }
+        document.getElementById("ejercicio4").innerHTML = text4;
+        // Ejercicio 5
+        let array = ["Angel", "Lucía", "Marcos", "Sofía", "David"];
+        let text5 = "";
+        for (let e = 0; e < array.length; e++) {
+            text5 += array[e] + ", ";
+        }
+        document.getElementById("ejercicio5").innerHTML = "Nombres en el array: " + text5;
+        // Ejercicio 6
+        let altura = 9;
+        let text6 = "";
+        for (let i = 1; i <= altura; i++) {
+            let linea = "";
+      for (let j = 1; j <= i; j++) {
+        linea += "*";
+      }
+        text6 += linea + "<br>";
+    }
+    document.getElementById("ejercicio6").innerHTML = text6;
+    // Ejercicio 7
+    let sum2 = 0;
+        for (let f = 1; f <= 50; f++) {
+            if (f % 2 === 0) {
+                sum2 += f;
+            }
+        }
+        document.getElementById("ejercicio7").innerHTML = "La suma de los pares del 1 al 50 es: " + sum2;
+    // Ejercicio 8
+    let text8 = "";
+        for (let g = 30; g >= 20; g--) {
+            text8 += g + " ";
+        }
+        document.getElementById("ejercicio8").innerHTML = "Números del 30 al 20 en orden descendente: " + text8;
+    // Ejercicio 9
+    let suma_de_array = 0;
+    let array2 = [8, 14, 15, 28, 22, 35, 42];
+    for (let h = 0; h < array2.length; h++) {
+        suma_de_array += array2[h];
+    }
+    let media = suma_de_array / array2.length;
+    document.getElementById("ejercicio9").innerHTML = "La media del array es: " + media;
+        </script>
+</body>
+</html>

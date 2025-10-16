@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+    <body>
+    <h1>Ejercicio 2</h1>
+        <p id="ejercicio1"></p>
+        <p id="ejercicio2"></p>
+        <p id="ejercicio3"></p>
+        <p id="ejercicio4"></p>
+        <p id="ejercicio5"></p>
+        <p id="ejercicio6"></p>
+        <p id="ejercicio7"></p>
+        <p id="ejercicio8"></p>
+        <script>
+    // Ejercicio 1
+    let number = 6;
+    let positive;
+    if (number > 0) {
+        positive = "El número es positivo";
+    } else if (number < 0) {
+        positive = "El número es negativo";
+    } else {
+        positive = "El número es cero";
+    }
+    document.getElementById("ejercicio1").innerHTML = positive;
+    // Ejercicio 2
+    let edad = 20;
+    let mayorDeEdad;
+    if (edad < 18) {
+        mayorDeEdad = "Eres menor de edad";
+    } else if (edad >= 18 && edad < 65) {
+        mayorDeEdad = "Eres mayor de edad";
+    } else {
+        mayorDeEdad = "Eres un anciano";
+    }
+    document.getElementById("ejercicio2").innerHTML = mayorDeEdad;
+    // Ejercicio 3
+    let text = "";
+    for (let i = 0; i <= 4; i++) {
+        text += i + " ";
+    }
+    document.getElementById("ejercicio3").innerHTML = text;
+    // Ejercicio 4
+    let text2 = "";
+    let k = 0;
+    while (k <= 4) {
+        text2 += k + " ";
+        k++;
+    }
+    document.getElementById("ejercicio4").innerHTML = text2;
+    // Ejercicio 5
+    let text3 = "";
+    let l = 0;
+    do {
+        text3 += l + " ";
+        l++;
+    } while (l <= 4);
+    document.getElementById("ejercicio5").innerHTML = text3;
+    // Ejercicio 6
+    let text4 = "";
+    for (let m = 0; m <= 8; m++) {
+        if (m === 3) {break;}
+        text4 += m + " ";
+    }
+    document.getElementById("ejercicio6").innerHTML = text4;
+    // Ejercicio 7
+    let text5 = "";
+    for (let j = 0; j <= 8; j++) {
+        if (j === 2) {continue;}
+        text5 += j + " ";
+    }
+    document.getElementById("ejercicio7").innerHTML = text5;
+    // Ejercicio 8
+    let numero = parseInt(prompt("Introduce un número del 1 al 12:"));
+    let mes;
+    switch (numero) {
+        case 1:
+            mes = "Enero";
+            break;
+        case 2:
+            mes = "Febrero";
+            break;
+        case 3:
+            mes = "Marzo";
+            break;
+        case 4:
+            mes = "Abril";
+            break;
+        case 5:
+            mes = "Mayo";
+            break;
+        case 6:
+            mes = "Junio";
+            break;
+        case 7:
+            mes = "Julio";
+            break;
+        case 8:
+            mes = "Agosto";
+            break;
+        case 9:
+            mes = "Septiembre";
+            break;
+        case 10:
+            mes = "Octubre";
+            break;
+        case 11:
+            mes = "Noviembre";
+            break;
+        case 12:
+            mes = "Diciembre";
+            break;
+        default:
+            mes = "Número incorrecto";
+    }
+    document.getElementById("ejercicio8").innerHTML = mes;
+        </script>
+    </body>
+</html>
